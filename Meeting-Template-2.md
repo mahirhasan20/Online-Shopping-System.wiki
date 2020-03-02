@@ -1,0 +1,1 @@
+[CSE327_Meeting_Minutes_Template_2.pdf](https://github.com/mahirhasan20/Online-Shopping-System/blob/master/CSE327_Meeting_Minutes_Template_2.pdf)
