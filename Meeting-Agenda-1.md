@@ -1,0 +1,1 @@
+[CSE327_Meeting_Agenda_1.pdf](https://github.com/mahirhasan20/Online-Shopping-System/blob/master/CSE327_Meeting_Agenda_1.pdf)
