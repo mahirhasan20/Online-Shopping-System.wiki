@@ -1,1 +1,1 @@
-[https://github.com/mahirhasan20/Online-Shopping-System/blob/master/CSE327_Requirements_Specification_layout.pdf](srs)
+[CSE327_Requirements_Specification_layout.pdf](fd)
