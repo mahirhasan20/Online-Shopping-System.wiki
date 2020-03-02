@@ -9,6 +9,7 @@ We will use Camal-casing as our code standard.
 if-else : 
    if a>1:
     someThing;
+
 else:
     nothingElse;
     
