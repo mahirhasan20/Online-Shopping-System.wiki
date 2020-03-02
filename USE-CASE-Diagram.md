@@ -1,5 +1,6 @@
 1.
 
+
 Use Case Name : Login
 
 Actor: User, System
@@ -29,6 +30,7 @@ a. Successful login- logging into the system.
 b. Unsuccessful login- stay in the same page showing error message.
 
 c. Exception- stay in the same page if possible.
+
 
 
 
@@ -65,6 +67,8 @@ b. Unsuccessful: Stay in the same page, don't create any user showing failure me
 c. Exception : Stay in the same page if possible.
 
 
+
+
 3.
 Actor: Profile
 
@@ -89,6 +93,8 @@ a. URL of "Profile" hyperlink page.
 Post-condition:
 
 b. Successful: Information changed successfully.
+
+
 
 
 
@@ -126,6 +132,8 @@ c. Exception : Stay in the same page if possible.
 
 
 
+
+
 5.
 Use case name:  Cart.
 
@@ -156,6 +164,8 @@ a. Successful:  a. Product added/removed successfully.
 b. Unsuccessful: Stay in the same page, don't create any user showing failure message/correction message.
 
 c. Exception : Stay in the same page if possible.
+
+
 
 
 
@@ -193,6 +203,8 @@ c.	Exception : Stay in the same page if possible.
 
 
 
+
+
 7.
 
 Use case name:  Confirmation.
@@ -207,9 +219,9 @@ b.
 
 Exception:
 
-1. Confirmation wiil not execute properly.
+a. Confirmation wiil not execute properly.
 
-2. No database found.
+b. No database found.
 
 Pre-condition:
 
@@ -224,6 +236,8 @@ a.	Successful:  a.
 b. Unsuccessful: Stay in the same page, don't create any user showing failure message/correction message.
 
 c. Exception : Stay in the same page if possible.
+
+
 
 
 
@@ -263,6 +277,8 @@ c. Exception : Stay in the same page if possible.
 
 
 
+
+
 9.
 
 Use case name:  Promo code
@@ -293,6 +309,9 @@ b. Unsuccessful: Stay in the same page, don't create any user showing failure me
 c. Exception : Stay in the same page if possible.
 
 
+
+
+
 10.
 
 Use case name:  Advance calculator 
@@ -321,6 +340,9 @@ a.Successful:  User can calculate their desires successfully.
 b. Unsuccessful: Stay in the same page, don't create any user showing failure message/correction                                                                                       message.
 
 c. Exception : Stay in the same page if possible.
+
+
+
 
 
 11.
