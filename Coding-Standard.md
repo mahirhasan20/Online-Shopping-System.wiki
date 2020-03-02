@@ -6,7 +6,8 @@ We will use Camal-casing as our code standard.
 
 2. Indenting : Four space.
 
-if-else : 
+if-else :
+ 
    if a>1:
     someThing;
 
