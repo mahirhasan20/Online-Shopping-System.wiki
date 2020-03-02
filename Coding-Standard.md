@@ -15,7 +15,9 @@ else:
     nothingElse;
     
 
-3. class: class Person:
+3. class: 
+
+class Person:
        def __init__(self, name, age):
 
        self.name = name
