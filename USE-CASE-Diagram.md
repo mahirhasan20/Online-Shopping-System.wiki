@@ -211,7 +211,7 @@ b. Unsuccessful: Stay in the same page, don't create any user showing failure me
    message.
 c. Exception : Stay in the same page if possible.
 
-11.
+10.
 Use case name:  Advance calculator 
 Actor: User.
 
