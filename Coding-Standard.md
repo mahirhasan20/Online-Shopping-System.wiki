@@ -1,38 +1,62 @@
-Welcome to the Online-Shopping-System wiki!
+We will declare everything in this sequence.
 
-We will use Camal-casing as our code standard.
+1. Variables-
 
-1. variable : int variableOne, variableTwo;
-
-2. Indenting : Four space.
-
-if-else :
- 
-   if a>1:
-    someThing;
-
-else:
-    nothingElse;
-    
-
-3. class: 
-
-class Person:
-       def __init__(self, name, age):
-
-       self.name = name
-
-       self.age = age
-
-       personOne = Person("", )
-
-       print(peronOne.name)
-
-       print(personOne.age) 
+static
+constant
+final
+variable
 
 
-4. Method : def advanceCalculator(){
+How to declare variables-
 
-         }
+int variableOne, variableTwo;
+
+
+2. Capsulation-
+
+public
+private
+protected
+
+
+
+3. Method- 
+
+def studentFunction():
+  print("Hello Students")
+
+studentFunction()
+
+
+
+
+4. Class-
+
+class cseStudent: 
+    stream = 'cse' 
+    def __init__(self,name,roll): 
+        self.name = name
+        self.roll = roll
+  
+
+studentOne = CSStudent('Geek', 1) 
+studentTwo = CSStudent('Nerd', 2) 
+  
+print(studentOne.stream)
+print(studentTwo.stream)
+print(studentOne.name) 
+print(studentTwo.name)
+print(studentOne.roll)
+print(studentTwo.roll)
+
+
+
+  
+
+
+
+
+
 
 
