@@ -1,6 +1,6 @@
 We will declare everything in this sequence.
 
-1. Variables-
+***1. Variables-
 
 
 static
@@ -17,11 +17,7 @@ How to declare variables-
 int variableOne, variableTwo;
 
 
-
-
-
-
-2. Capsulation-
+***2. Capsulation-
 
 
 public
@@ -30,10 +26,7 @@ private
 
 protected
 
-
-
-
-3. Method-
+***3. Method-
  
 
 def studentFunction():
@@ -43,10 +36,7 @@ def studentFunction():
 
 studentFunction()
 
-
-
-
-4. Class-
+***4. Class-
 
 
 class cseStudent: 
@@ -77,14 +67,3 @@ print(studentTwo.name)
 print(studentOne.roll)
 
 print(studentTwo.roll)
-
-
-
-  
-
-
-
-
-
-
-
