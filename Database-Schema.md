@@ -1,0 +1,1 @@
+![Database Schema](https://github.com/mahirhasan20/Online-Shopping-System/blob/master/Databse%20Schema.jpg)
