@@ -1,1 +1,0 @@
-![](https://github.com/mahirhasan20/Online-Shopping-System/blob/master/CSE327_Meeting_Minutes_3.pdf)
